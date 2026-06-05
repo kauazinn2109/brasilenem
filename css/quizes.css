@@ -1,0 +1,191 @@
+body{
+    background:#FEFAE0;
+}
+
+.container{
+    max-width:800px;
+    margin:auto;
+    padding:40px;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:30px;
+    font-family: "Roboto mono",monospace;
+}
+
+.progresso{
+    width:100%;
+    height:15px;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.barra{
+    height:100%;
+    background:#D4A373;
+}
+
+.contador{
+    text-align:center;
+    margin:15px 0;
+}
+
+form{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.alternativa{
+    display:block;
+    padding:15px;
+    margin:10px 0;
+    background:#E9EDC9;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button{
+    width:100%;
+    margin-top:20px;
+    border:none;
+    background:#D4A373;
+    color:white;
+    padding:15px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.certo{
+    color:green;
+    font-weight:bold;
+}
+
+.erro{
+    color:red;
+    font-weight:bold;
+}
+
+.explicacao{
+    background:#E9EDC9;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+.resultado{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 20px;
+    background:#D4A373;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+}
+
+.botoes-finais{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-top:25px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    text-decoration:none;
+    padding:14px 24px;
+    border-radius:10px;
+    background:#D4A373;
+    color:white;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+}
+
+.voltar{
+    background:#CCD5AE;
+    color:#283618;
+}
+
+@media (max-width: 768px){
+
+    .container{
+        width:95%;
+        padding:20px;
+    }
+
+    h1{
+        font-size:1.8rem;
+        text-align:center;
+    }
+
+    h2{
+        font-size:1.2rem;
+    }
+
+    .alternativa{
+        padding:12px;
+        font-size:0.95rem;
+    }
+
+    button{
+        width:100%;
+        padding:15px;
+    }
+
+    .botoes-finais{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .btn{
+        width:100%;
+        text-align:center;
+    }
+
+}
+
+/*rodapé*/
+.footer {
+    background-color: #FAEDCD;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+    bottom: 0;
+}
+
+.footer p {
+    color: #747752;
+}
+
+.footer-links {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer-links a {
+    color: #e0afa0;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ad7c4b;
+}
+

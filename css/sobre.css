@@ -1,0 +1,130 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#FEFAE0;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+    padding:40px 0;
+}
+
+.voltar{
+    text-decoration:none;
+    color:#283618;
+    font-weight:bold;
+}
+
+.sobre-card{
+    margin-top:20px;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+h1{
+    color:#283618;
+    margin-bottom:10px;
+    font-family: "Roboto mono",monospace;
+}
+
+.subtitulo{
+    color:#606C38;
+    margin-bottom:30px;
+}
+
+h2{
+    margin-top:30px;
+    margin-bottom:15px;
+    color:#283618;
+}
+
+p{
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+ul{
+    margin-left:20px;
+    line-height:2;
+}
+
+@media (max-width: 768px){
+
+    .container{
+        width:95%;
+        padding:20px 0;
+    }
+
+    .sobre-card{
+        padding:25px;
+    }
+
+    h1{
+        font-size:2rem;
+        text-align:center;
+    }
+
+    h2{
+        font-size:1.4rem;
+    }
+
+    p{
+        font-size:0.95rem;
+        line-height:1.7;
+    }
+
+    ul{
+        margin-left:15px;
+    }
+
+    .tecnologias{
+        justify-content:center;
+    }
+
+    .tecnologias span{
+        width:100%;
+        text-align:center;
+    }
+
+}
+
+
+/*rodapé*/
+.footer {
+    background-color: #FAEDCD;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+    bottom: 0;
+}
+
+.footer p {
+    color: #747752;
+}
+
+.footer-links {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer-links a {
+    color: #e0afa0;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ad7c4b;
+}
